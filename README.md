@@ -1,5 +1,7 @@
 # SafeGuard
 
+Built by **Abdul Rafay Khan**, AI Engineer: [portfolio](https://abdul-rafay-khan-portfolio-plum.vercel.app) · [case study](https://abdul-rafay-khan-portfolio-plum.vercel.app/work/safeguard)
+
 AI-assisted video surveillance console: multi-camera live monitoring, explainable violence
 detection, consent-based face matching, real-time alerts, analytics and recorded-video analysis,
 with authentication, auditing and automatic data retention built in.
